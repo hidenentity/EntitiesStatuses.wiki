@@ -11,10 +11,17 @@
 2. Change state/states of entities (Application logic).
 3. Data summarization.
 
-### But before this we should provide the next ones:
+### But before this we should provide the next metadata flow:
 1. Configure data entities.
 2. Configure logic/ data statuses/ workflow.
 3. Configure data summarization.
-4. User permissions 
+4. User permissions: defining permissions.
+5. User groups.
+6. User roles.
+
+### There are three types of main flows:
+1. Admin flow.
+2. Privileged User flow.
+3. Regular User flow.
 
 

@@ -1,4 +1,4 @@
-### Serverside
+### Backend
 
 #### Tech Stack 0
 * Java 8
@@ -12,17 +12,20 @@
 * Mongo DB
 * PM2 / npm
 
-### Clientside
+### Frontend
 
 #### Tech Stack 0
 * Angular 2
 * Typescript
 * Protractor
+* Material Ui
+
 
 #### Tech Stack 1
 * React
 * ES 2016
 * Jest
+* Material Ui
 
 ### Deployment
 

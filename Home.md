@@ -1,8 +1,8 @@
-Welcome to the EntitiesStatuses wiki!
+#### Welcome to the EntitiesStatuses wiki!
 
-[Solution arcitecture](Solution-architecture)
+##### [Solution arcitecture](Solution-architecture)
 
-[Tech Stack](Tech-Stack)
+##### [Tech Stack](Tech-Stack)
 
-Stages of project:
+##### Stages of project:
 1. [First stage](First-stage)

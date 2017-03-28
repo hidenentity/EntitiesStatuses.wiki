@@ -6,3 +6,5 @@ There are next parts in this wiki:
 
 [Tech Stack](Tech-Stack)
 
+Stages of project:
+1. [First stage](First-stage)
